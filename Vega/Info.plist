@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>com.googleusercontent.apps.539697333504-ftrr70fg1p7dh7hjjimonbc7ohd84vkn</string>
+            </array>
+        </dict>
+    </array>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Vega uses the microphone to transcribe your voice prompts.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Vega uses on-device speech recognition to convert your voice into messages.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Vega uses the camera to capture live meal check-in photos and family moments.</string>
+</dict>
+</plist>
